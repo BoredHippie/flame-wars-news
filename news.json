@@ -1,15 +1,27 @@
 {
-  "posts": [
-    {
-      "id": "2026-12-08-v024",
-      "date": "2026-12-08",
-      "kind": "update",
-      "title": "0.24: Thirty more Daily Editions",
-      "body": "Batch two of the Limited Edition Relics is in: thirty more daily-only finds, each one foiled and dated the day you unbox it. You're reading this on the new Feed, where we'll post updates, Relic drops and what's coming next. Heroes also got a softer glow, so they stand out without the hard outline.",
-      "image": "res://assets/ui/relics/day_one_wristband_128.png",
-      "link_screen": "collection",
-      "link_data": {"daily": true},
-      "pinned": true
-    }
-  ]
+ "posts": [
+  {
+   "id": "2026-12-08-v025",
+   "date": "2026-12-08",
+   "kind": "update",
+   "title": "0.25: Five new kinds of wasteland",
+   "body": "Skirmish maps now come in five new landforms, each with its own ground, landmarks and trouble. Wade through a Flooded Retail Park while the tide creeps in, fight between the server halls of a Rewilded Data Centre, dodge dust devils on the Salt Flat Festival Grounds, hold the high ridges of Landfill Ridge before the methane vents blow, or push block by block through Scorched Suburbia. Car hulks, hoardings and fences now give cover until someone knocks them down. Classic maps, the Daily Drop and ranked play stay exactly as they were.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v025-flooded.jpg",
+   "link_screen": "skirmish",
+   "pinned": true
+  },
+  {
+   "id": "2026-12-08-v024",
+   "date": "2026-12-08",
+   "kind": "update",
+   "title": "0.24: Thirty more Daily Editions",
+   "body": "Batch two of the Limited Edition Relics is in: thirty more daily-only finds, each one foiled and dated the day you unbox it. You're reading this on the new Feed, where we'll post updates, Relic drops and what's coming next. Heroes also got a softer glow, so they stand out without the hard outline.",
+   "image": "res://assets/ui/relics/day_one_wristband_128.png",
+   "link_screen": "collection",
+   "link_data": {
+    "daily": true
+   },
+   "pinned": false
+  }
+ ]
 }
