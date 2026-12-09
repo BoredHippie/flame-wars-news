@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "id": "2026-12-09-v026",
+   "date": "2026-12-09",
+   "kind": "update",
+   "title": "0.26: Tech worth fighting over",
+   "body": "Every Skirmish now has tech buildings to fight over. Send an engineer, hold the door for ten seconds, and it's yours, unless someone shoots it out from under you. New this time: a Recycling Plant that sweetens every harvest, a Pump Station that keeps your feet dry on Flooded maps, and a Repo Lot that lets any faction call in the Repo Truck, which hooks enemy vehicles and keeps a cut. Easy AI now plays like an actual beginner, and the first two Training lessons are fixed.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v026-tech.jpg",
+   "link_screen": "skirmish",
+   "pinned": true
+  },
+  {
    "id": "2026-12-08-v025",
    "date": "2026-12-08",
    "kind": "update",
@@ -8,7 +18,7 @@
    "body": "Skirmish maps now come in five new landforms, each with its own ground, landmarks and trouble. Wade through a Flooded Retail Park while the tide creeps in, fight between the server halls of a Rewilded Data Centre, dodge dust devils on the Salt Flat Festival Grounds, hold the high ridges of Landfill Ridge before the methane vents blow, or push block by block through Scorched Suburbia. Car hulks, hoardings and fences now give cover until someone knocks them down. Classic maps, the Daily Drop and ranked play stay exactly as they were.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v025-flooded.jpg",
    "link_screen": "skirmish",
-   "pinned": true
+   "pinned": false
   },
   {
    "id": "2026-12-08-v024",
