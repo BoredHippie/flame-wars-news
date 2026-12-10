@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "id": "2026-12-10-v027",
+   "date": "2026-12-10",
+   "kind": "update",
+   "title": "0.27: Act 1 of the new campaign",
+   "body": "The new campaign starts here. Act 1 has six missions across all four factions, with Feed Broadcast cutscenes between them and every spoken line shown on screen. Walls now run right up to ridge edges, and gates are three cells wide and sink into the ground as your units pass. Units no longer give up when they chase a building from far away, so attacks finish what they start and fewer skirmishes end in a stalemate.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v027-act1.jpg",
+   "link_screen": "campaign",
+   "pinned": true
+  },
+  {
    "id": "2026-12-10-v0262",
    "date": "2026-12-10",
    "kind": "update",
@@ -8,7 +18,7 @@
    "body": "A polish pass focused on frame rate. The game now asks your phone to draw about half as much every frame, and Landfill Ridge's methane vents no longer drag it down. The build menu reads better, with clear names on locked buttons, and a handful of screens lost their clipped text and overlaps. Knocked-out tech, breaking cover and dust devils are easier to read too. No rule changes: your matches play exactly as before, just smoother.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v0262-landfill.jpg",
    "link_screen": "skirmish",
-   "pinned": true
+   "pinned": false
   },
   {
    "id": "2026-12-09-v026",
