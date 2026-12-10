@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "id": "2026-12-10-v0262",
+   "date": "2026-12-10",
+   "kind": "update",
+   "title": "0.26.2: Smoother on phones",
+   "body": "A polish pass focused on frame rate. The game now asks your phone to draw about half as much every frame, and Landfill Ridge's methane vents no longer drag it down. The build menu reads better, with clear names on locked buttons, and a handful of screens lost their clipped text and overlaps. Knocked-out tech, breaking cover and dust devils are easier to read too. No rule changes: your matches play exactly as before, just smoother.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v0262-landfill.jpg",
+   "link_screen": "skirmish",
+   "pinned": true
+  },
+  {
    "id": "2026-12-09-v026",
    "date": "2026-12-09",
    "kind": "update",
@@ -8,7 +18,7 @@
    "body": "Every Skirmish now has tech buildings to fight over. Send an engineer, hold the door for ten seconds, and it's yours, unless someone shoots it out from under you. New this time: a Recycling Plant that sweetens every harvest, a Pump Station that keeps your feet dry on Flooded maps, and a Repo Lot that lets any faction call in the Repo Truck, which hooks enemy vehicles and keeps a cut. Easy AI now plays like an actual beginner, and the first two Training lessons are fixed.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v026-tech.jpg",
    "link_screen": "skirmish",
-   "pinned": true
+   "pinned": false
   },
   {
    "id": "2026-12-08-v025",
