@@ -1,14 +1,23 @@
 {
  "posts": [
   {
+   "id": "2026-12-11-v028",
+   "date": "2026-12-11",
+   "kind": "update",
+   "title": "0.28: Act 2 of the new campaign",
+   "body": "Act 2 is here: six new missions that take every faction somewhere new. Hold a hedge wall against ladder-wielding Disruptors, clear a Collective-occupied town block room by room, survive the Podcast Uncle going live, march a column across the floodplain, race the Free Range to a Legendary Relic, and push for Tier 4 before the Mass Report lands. New Feed Broadcasts run between missions, and the act ends with the \"Everyone Won\" comic. Act 1 is fairer too, with gentler early rushes in 1.2 and 1.4 and an easier Hot Drop race in 1.6 on Easy.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v028-act2.jpg",
+   "link_screen": "campaign",
+   "pinned": true
+  },
+  {
    "id": "2026-12-11-v0271",
    "date": "2026-12-11",
    "kind": "update",
    "title": "0.27.1: Campaign and Training fixed on phones",
    "body": "Phone builds were missing the hand-made map files, so campaign missions and Training lessons opened on a blank black map with no base. That's fixed: every mission now opens on its real map with your base in place. Act 1 also got a once-over as a player would see it, with clearer menus in the raid mission, fairer starting Scrap in 1.3, a Hot Drop race counter in 1.6, and no more speech boxes stacking up on top of each other.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v027-act1.jpg",
-   "link_screen": "campaign",
-   "pinned": true
+   "link_screen": "campaign"
   },
   {
    "id": "2026-12-10-v027",
@@ -17,8 +26,7 @@
    "title": "0.27: Act 1 of the new campaign",
    "body": "The new campaign starts here. Act 1 has six missions across all four factions, with Feed Broadcast cutscenes between them and every spoken line shown on screen. Walls now run right up to ridge edges, and gates are three cells wide and sink into the ground as your units pass. Units no longer give up when they chase a building from far away, so attacks finish what they start and fewer skirmishes end in a stalemate.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v027-act1.jpg",
-   "link_screen": "campaign",
-   "pinned": false
+   "link_screen": "campaign"
   },
   {
    "id": "2026-12-10-v0262",
@@ -27,8 +35,7 @@
    "title": "0.26.2: Smoother on phones",
    "body": "A polish pass focused on frame rate. The game now asks your phone to draw about half as much every frame, and Landfill Ridge's methane vents no longer drag it down. The build menu reads better, with clear names on locked buttons, and a handful of screens lost their clipped text and overlaps. Knocked-out tech, breaking cover and dust devils are easier to read too. No rule changes: your matches play exactly as before, just smoother.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v0262-landfill.jpg",
-   "link_screen": "skirmish",
-   "pinned": false
+   "link_screen": "skirmish"
   },
   {
    "id": "2026-12-09-v026",
@@ -37,8 +44,7 @@
    "title": "0.26: Tech worth fighting over",
    "body": "Every Skirmish now has tech buildings to fight over. Send an engineer, hold the door for ten seconds, and it's yours, unless someone shoots it out from under you. New this time: a Recycling Plant that sweetens every harvest, a Pump Station that keeps your feet dry on Flooded maps, and a Repo Lot that lets any faction call in the Repo Truck, which hooks enemy vehicles and keeps a cut. Easy AI now plays like an actual beginner, and the first two Training lessons are fixed.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v026-tech.jpg",
-   "link_screen": "skirmish",
-   "pinned": false
+   "link_screen": "skirmish"
   },
   {
    "id": "2026-12-08-v025",
@@ -47,8 +53,7 @@
    "title": "0.25: Five new kinds of wasteland",
    "body": "Skirmish maps now come in five new landforms, each with its own ground, landmarks and trouble. Wade through a Flooded Retail Park while the tide creeps in, fight between the server halls of a Rewilded Data Centre, dodge dust devils on the Salt Flat Festival Grounds, hold the high ridges of Landfill Ridge before the methane vents blow, or push block by block through Scorched Suburbia. Car hulks, hoardings and fences now give cover until someone knocks them down. Classic maps, the Daily Drop and ranked play stay exactly as they were.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v025-flooded.jpg",
-   "link_screen": "skirmish",
-   "pinned": false
+   "link_screen": "skirmish"
   },
   {
    "id": "2026-12-08-v024",
@@ -60,8 +65,7 @@
    "link_screen": "collection",
    "link_data": {
     "daily": true
-   },
-   "pinned": false
+   }
   }
  ]
 }
