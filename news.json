@@ -1,14 +1,23 @@
 {
  "posts": [
   {
+   "id": "2026-12-12-v030",
+   "date": "2026-12-12",
+   "kind": "update",
+   "title": "0.30: Act 4, Logged Off",
+   "body": "The finale is here, and all 24 Campaign 2.0 missions are out. Pick who you trust and lead that faction through Act 4: cut the Feed's towers, take its server farm, storm the Facilitator's stronghold, ride out an algorithm storm, then walk into the core and log it off. Each side has its own ally rotation and its own ending comic, and you can switch sides any time to collect all four in the Endings gallery. Spoiler warning: the Feed may not take it well.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v030-act4.jpg",
+   "link_screen": "campaign",
+   "pinned": true
+  },
+  {
    "id": "2026-12-12-v029",
    "date": "2026-12-12",
    "kind": "update",
    "title": "0.29: Act 3, Ratio'd",
    "body": "Act 3 is here and the Feed finally shows its hand. Audit its relay masts with the Officer, keep the grid on in a three-way tech fight, cross a floodplain with the tide coming in, raid a server farm guarded by \"contractors\", hold the line beside your oldest enemy, and follow the money to the Feed's accounts. Somebody has been paid for moderation since before Act 1, and the \"Ratio'd\" comic shows who. Also in this build: a Disruptors balance fix for Mild chaos, so their harvesters no longer get the early discount.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v029-act3.jpg",
-   "link_screen": "campaign",
-   "pinned": true
+   "link_screen": "campaign"
   },
   {
    "id": "2026-12-11-v028",
