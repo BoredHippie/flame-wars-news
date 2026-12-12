@@ -1,14 +1,23 @@
 {
  "posts": [
   {
+   "id": "2026-12-12-v029",
+   "date": "2026-12-12",
+   "kind": "update",
+   "title": "0.29: Act 3, Ratio'd",
+   "body": "Act 3 is here and the Feed finally shows its hand. Audit its relay masts with the Officer, keep the grid on in a three-way tech fight, cross a floodplain with the tide coming in, raid a server farm guarded by \"contractors\", hold the line beside your oldest enemy, and follow the money to the Feed's accounts. Somebody has been paid for moderation since before Act 1, and the \"Ratio'd\" comic shows who. Also in this build: a Disruptors balance fix for Mild chaos, so their harvesters no longer get the early discount.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v029-act3.jpg",
+   "link_screen": "campaign",
+   "pinned": true
+  },
+  {
    "id": "2026-12-11-v028",
    "date": "2026-12-11",
    "kind": "update",
    "title": "0.28: Act 2 of the new campaign",
    "body": "Act 2 is here: six new missions that take every faction somewhere new. Hold a hedge wall against ladder-wielding Disruptors, clear a Collective-occupied town block room by room, survive the Podcast Uncle going live, march a column across the floodplain, race the Free Range to a Legendary Relic, and push for Tier 4 before the Mass Report lands. New Feed Broadcasts run between missions, and the act ends with the \"Everyone Won\" comic. Act 1 is fairer too, with gentler early rushes in 1.2 and 1.4 and an easier Hot Drop race in 1.6 on Easy.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v028-act2.jpg",
-   "link_screen": "campaign",
-   "pinned": true
+   "link_screen": "campaign"
   },
   {
    "id": "2026-12-11-v0271",
