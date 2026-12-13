@@ -1,14 +1,23 @@
 {
  "posts": [
   {
+   "id": "2026-12-13-v031",
+   "date": "2026-12-13",
+   "kind": "update",
+   "title": "0.31: AIs with a mind of their own",
+   "body": "Skirmish opponents just got a lot harder to read. The new SURPRISE ME style (now the default) rolls a fresh personality each match, openings vary, Raiders actually raid your harvesters, and every AI now changes its game plan mid-match: rushing, booming, teching, turtling up before a big strike, or harassing, switching when it loses an army, falls behind or just gets bored. It won't always go for your HQ first any more either. Easy stays easy.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v031-ai.jpg",
+   "link_screen": "skirmish",
+   "pinned": true
+  },
+  {
    "id": "2026-12-12-v030",
    "date": "2026-12-12",
    "kind": "update",
    "title": "0.30: Act 4, Logged Off",
    "body": "The finale is here, and all 24 Campaign 2.0 missions are out. Pick who you trust and lead that faction through Act 4: cut the Feed's towers, take its server farm, storm the Facilitator's stronghold, ride out an algorithm storm, then walk into the core and log it off. Each side has its own ally rotation and its own ending comic, and you can switch sides any time to collect all four in the Endings gallery. Spoiler warning: the Feed may not take it well.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v030-act4.jpg",
-   "link_screen": "campaign",
-   "pinned": true
+   "link_screen": "campaign"
   },
   {
    "id": "2026-12-12-v029",
