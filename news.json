@@ -1,6 +1,15 @@
 {
  "posts": [
   {
+   "id": "2026-12-14-v033",
+   "date": "2026-12-14",
+   "kind": "update",
+   "title": "0.33: A proper boot-up and a faster game",
+   "body": "Flame Wars now boots up in style. The Feed's flame icon comes alive, its notification badge counts up as the game loads, and every faction gets roasted on the progress bar before the wordmark slams in and burns through to the title. It also hides the few frozen seconds you used to get at start-up. Under the hood is a full phone performance pass: a faster engine build, lighter unit movement maths, less work drawing every unit each frame, and much less texture memory. Battles should run smoother, with the same results as before.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v033-boot.jpg",
+   "pinned": true
+  },
+  {
    "id": "2026-12-14-v032",
    "date": "2026-12-14",
    "kind": "update",
@@ -8,7 +17,7 @@
    "body": "There's a new MASTERY button on the title screen: hand-made challenge missions that test how well you really know each faction. Each one bends a rule (keep a quorum of 10 units, keep your one Genny running, never let the Founder die) and asks you to win anyway. Earn up to 3 stars per mission. Stars raise your faction rank from Recruit to Legend and unlock banners, gold Elite trim, medals and frames for your Collection. The first 8 missions are in now, with more on the way. Replays have moved to Settings.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v032-mastery.jpg",
    "link_screen": "mastery",
-   "pinned": true
+   "pinned": false
   },
   {
    "id": "2026-12-13-v031",
