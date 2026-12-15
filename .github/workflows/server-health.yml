@@ -1,0 +1,53 @@
+# Flame Wars online server watch. Runs on GitHub's own runners (free for this
+# public repo), every 15 minutes. Needs one repository variable:
+#   Settings > Secrets and variables > Actions > Variables > FW_SERVER = play.<domain>
+# With no variable it does nothing. Two failed checks in a row open one
+# "Online server is down" issue (GitHub emails the repo owner); the next good
+# check closes it with a comment. No other account or service needed.
+name: server-health
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+permissions:
+  issues: write
+  contents: read
+concurrency: server-health
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the API (/v1/health) and the relay (WebSocket upgrade), twice 60 s apart
+        id: probe
+        env:
+          SERVER: ${{ vars.FW_SERVER }}
+        run: |
+          if [ -z "$SERVER" ]; then echo "state=off" >> "$GITHUB_OUTPUT"; exit 0; fi
+          api() { curl -fsS --max-time 15 "https://$SERVER/v1/health" | grep -q '"ok": *true'; }
+          relay() {
+            code=$(curl -s --http1.1 -o /dev/null -w '%{http_code}' --max-time 5 \
+              -H "Connection: Upgrade" -H "Upgrade: websocket" -H "Sec-WebSocket-Version: 13" \
+              -H "Sec-WebSocket-Key: dGhlIHNhbXBsZSBub25jZQ==" "https://$SERVER/" || true)
+            [ "$code" = "101" ]
+          }
+          ok() { api && relay; }
+          if ok; then echo "state=up" >> "$GITHUB_OUTPUT"; exit 0; fi
+          sleep 60
+          if ok; then echo "state=up" >> "$GITHUB_OUTPUT"; else echo "state=down" >> "$GITHUB_OUTPUT"; fi
+      - name: Open or close the alert issue
+        if: steps.probe.outputs.state != 'off'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STATE: ${{ steps.probe.outputs.state }}
+          SERVER: ${{ vars.FW_SERVER }}
+          REPO: ${{ github.repository }}
+        run: |
+          TITLE="Online server is down"
+          OPEN=$(gh issue list -R "$REPO" --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number // empty')
+          NOW=$(date -u +%FT%TZ)
+          if [ "$STATE" = "down" ] && [ -z "$OPEN" ]; then
+            gh issue create -R "$REPO" --title "$TITLE" --body "https://$SERVER/v1/health or the relay stopped answering at $NOW (two checks, 60 s apart). First things to try: reboot the VPS from the OVH panel; the game stack restarts by itself. Runbook: server/deploy/RUNBOOK.md in the game repo, section 'Logs and trouble'. This issue closes by itself when the server answers again."
+          elif [ "$STATE" = "up" ] && [ -n "$OPEN" ]; then
+            gh issue close "$OPEN" -R "$REPO" --comment "Back up at $NOW."
+          fi
