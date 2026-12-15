@@ -1,13 +1,23 @@
 {
  "posts": [
   {
+   "id": "2026-12-15-v034",
+   "date": "2026-12-15",
+   "kind": "update",
+   "title": "0.34: Mastery wave 2",
+   "body": "Eight more Faction Mastery missions are in, which finishes every Recruit and Veteran challenge. Hold Town Blocks with no factory, hold a choke with only towers and walls, live off wrecks with no Scrap fields, keep the Podcast Uncle talking through a siege, outlast an early rush, run a whole economy off one refinery, race the clock as the Disruptors, and pivot when your build list rotates every four minutes. Also in this build: speech bubbles no longer hide under the objectives panel, a fix for the once-a-second stutter, and the benchmark no longer shows a junk GPU number.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v034-mastery2.jpg",
+   "link_screen": "mastery",
+   "pinned": true
+  },
+  {
    "id": "2026-12-14-v033",
    "date": "2026-12-14",
    "kind": "update",
    "title": "0.33: A proper boot-up and a faster game",
    "body": "Flame Wars now boots up in style. The Feed's flame icon comes alive, its notification badge counts up as the game loads, and every faction gets roasted on the progress bar before the wordmark slams in and burns through to the title. It also hides the few frozen seconds you used to get at start-up. Under the hood is a full phone performance pass: a faster engine build, lighter unit movement maths, less work drawing every unit each frame, and much less texture memory. Battles should run smoother, with the same results as before.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v033-boot.jpg",
-   "pinned": true
+   "pinned": false
   },
   {
    "id": "2026-12-14-v032",
