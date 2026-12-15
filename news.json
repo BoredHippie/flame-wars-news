@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "id": "2026-12-15-v035",
+   "date": "2026-12-15",
+   "kind": "update",
+   "title": "0.35: Smoother phones, online gets loud",
+   "body": "On phones, the heaviest moments of a big battle are now spread across frames instead of landing in one, so huge fights hitch less. Online play got its full makeover ahead of launch: a radar search, a BEEF DETECTED card when an opponent turns up, a face-off versus screen, a burn into the match, and a Ratio'd results screen with rematch. The online server isn't switched on yet. We'll post here when it is.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v035-online.jpg",
+   "link_screen": "skirmish",
+   "pinned": true
+  },
+  {
    "id": "2026-12-15-v034",
    "date": "2026-12-15",
    "kind": "update",
@@ -8,7 +18,7 @@
    "body": "Eight more Faction Mastery missions are in, which finishes every Recruit and Veteran challenge. Hold Town Blocks with no factory, hold a choke with only towers and walls, live off wrecks with no Scrap fields, keep the Podcast Uncle talking through a siege, outlast an early rush, run a whole economy off one refinery, race the clock as the Disruptors, and pivot when your build list rotates every four minutes. Also in this build: speech bubbles no longer hide under the objectives panel, a fix for the once-a-second stutter, and the benchmark no longer shows a junk GPU number.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v034-mastery2.jpg",
    "link_screen": "mastery",
-   "pinned": true
+   "pinned": false
   },
   {
    "id": "2026-12-14-v033",
