@@ -1,14 +1,23 @@
 {
  "posts": [
   {
+   "id": "2026-12-16-v036",
+   "date": "2026-12-16",
+   "kind": "update",
+   "title": "0.36: Online is live, and units fight their own way",
+   "body": "The online server is switched on. Update to 0.36, then tap Online to find a real opponent. Units now fight with their own style: grunts swarm round a target, main tanks charge in when the odds are on their side, scouts dart in and out, and artillery keeps its distance. Every unit gets a small quirk of its own, so no two fights play out quite the same. The Collection book also gets the Collector's Ledger: rare Mint finds, polish stars, a Collector Level track with cosmetics, Relic Sets, a Pawn Shop for your duplicates and a backup code for your book. Campaign and Mastery missions play as before.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v036-ledger.jpg",
+   "link_screen": "online",
+   "pinned": true
+  },
+  {
    "id": "2026-12-15-v035",
    "date": "2026-12-15",
    "kind": "update",
    "title": "0.35: Smoother phones, online gets loud",
    "body": "On phones, the heaviest moments of a big battle are now spread across frames instead of landing in one, so huge fights hitch less. Online play got its full makeover ahead of launch: a radar search, a BEEF DETECTED card when an opponent turns up, a face-off versus screen, a burn into the match, and a Ratio'd results screen with rematch. The online server isn't switched on yet. We'll post here when it is.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v035-online.jpg",
-   "link_screen": "skirmish",
-   "pinned": true
+   "link_screen": "skirmish"
   },
   {
    "id": "2026-12-15-v034",
