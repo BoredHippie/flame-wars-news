@@ -17,7 +17,8 @@
    "title": "0.35: Smoother phones, online gets loud",
    "body": "On phones, the heaviest moments of a big battle are now spread across frames instead of landing in one, so huge fights hitch less. Online play got its full makeover ahead of launch: a radar search, a BEEF DETECTED card when an opponent turns up, a face-off versus screen, a burn into the match, and a Ratio'd results screen with rematch. The online server isn't switched on yet. We'll post here when it is.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v035-online.jpg",
-   "link_screen": "skirmish"
+   "link_screen": "skirmish",
+   "pinned": false
   },
   {
    "id": "2026-12-15-v034",
