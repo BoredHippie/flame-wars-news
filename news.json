@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "id": "2026-12-19-v039",
+   "date": "2026-12-19",
+   "kind": "update",
+   "title": "0.39: Welcome to the Slop Age",
+   "body": "Four tech moguls, one Feed. X-odus, the MacroSoft Foundation, Meh-ta Ranch and Amazen Prime all have new looks, names and weapons, and ChadGPT is watching. Skirmish matches now heat up as they go: hold ground outside your base for Hype, race for the Mega Well, fight over the Uplink, and survive the Viral Surge. The AI remembers where it lost, raids your economy, switches tech, and rage-quits when it's beaten. Battles hit harder, with screen shake, collapsing buildings and crews bailing out of wrecks. Campaign and Mastery missions play as before.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v039-slopage.jpg",
+   "link_screen": "skirmish",
+   "pinned": true
+  },
+  {
    "id": "2026-12-18-v038",
    "date": "2026-12-18",
    "kind": "update",
@@ -8,7 +18,7 @@
    "body": "The Feed runs on Slop now. Content Wells, half-buried server racks, pump out glowing Slop crystals that regrow while the Well pulses, so worked fields come back instead of running dry. Your harvesters got a makeover too, with cargo tanks you can watch fill up. Clout is now Hype: a meter that never drains, with three marks for your Trending powers. A few Skirmish tweaks keep every matchup fair under the new economy. Campaign and Mastery missions play as before.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v038-slop.jpg",
    "link_screen": "skirmish",
-   "pinned": true
+   "pinned": false
   },
   {
    "id": "2026-12-16-v036",
