@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "id": "2026-12-21-v040",
+   "date": "2026-12-21",
+   "kind": "update",
+   "title": "0.40: Every mogul plays by their own rules",
+   "body": "In Skirmish, each faction now fights its own way. X-odus can lift whole buildings and launch them anywhere, and call a Starlynx Drop onto a beacon. MacroSoft picks a Patch every few minutes (then freezes for the restart) and rents its army on Licensing. Meh-ta units earn Likes for kills and hit harder as they go viral, and the Feedbook Tower spawns hologram decoys. Amazen drones deliver new units straight to your rally point inside the Fulfilment Centre zone. Each faction also gets two new units, from the Boring Mole to the Fire Phone Torcher. Campaign and Mastery missions play as before.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v040-factions.jpg",
+   "link_screen": "skirmish",
+   "pinned": true
+  },
+  {
    "id": "2026-12-19-v039",
    "date": "2026-12-19",
    "kind": "update",
@@ -8,7 +18,7 @@
    "body": "Four tech moguls, one Feed. X-odus, the MacroSoft Foundation, Meh-ta Ranch and Amazen Prime all have new looks, names and weapons, and ChadGPT is watching. Skirmish matches now heat up as they go: hold ground outside your base for Hype, race for the Mega Well, fight over the Uplink, and survive the Viral Surge. The AI remembers where it lost, raids your economy, switches tech, and rage-quits when it's beaten. Battles hit harder, with screen shake, collapsing buildings and crews bailing out of wrecks. Campaign and Mastery missions play as before.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v039-slopage.jpg",
    "link_screen": "skirmish",
-   "pinned": true
+   "pinned": false
   },
   {
    "id": "2026-12-18-v038",
