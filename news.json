@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "id": "2026-12-23-v043",
+   "date": "2026-12-23",
+   "kind": "update",
+   "title": "0.43: Harvesters that can take a hit",
+   "body": "Raids on harvesters were deciding too many Skirmish matches. In Skirmish and the Daily Drop, every faction's harvester now shrugs off a fifth of incoming pierce damage, and the Tesler Semi gets a sturdier frame (1000 hp). Harvesters still don't fight back, so guard your Wells. Campaign and Mastery missions play as before.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v040-factions.jpg",
+   "link_screen": "skirmish",
+   "pinned": true
+  },
+  {
    "id": "2026-12-23-v042",
    "date": "2026-12-23",
    "kind": "update",
@@ -8,7 +18,7 @@
    "body": "In Skirmish and the Daily Drop, each faction now has its own prices and stats instead of sharing one price list. The Collective pays more for tougher units, the Free Range builds cheap and fast, Degrowth moves quicker, and the Disruptors pay a premium for units that hit hard. Support units like scout drones, buff drones and the $8 Blue Check now fire small junk shots, so no unit is just a punching bag. Harvesters, engineers and medics still don't fight. Campaign and Mastery missions play as before.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v040-factions.jpg",
    "link_screen": "skirmish",
-   "pinned": true
+   "pinned": false
   },
   {
    "id": "2026-12-22-v041",
