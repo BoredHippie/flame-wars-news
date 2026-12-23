@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "id": "2026-12-22-v041",
+   "date": "2026-12-22",
+   "kind": "update",
+   "title": "0.41: Egg Hunt",
+   "body": "Relics now drop onto the map as Eggs in Skirmish and the Daily Drop. From 3:00 an Egg lands every couple of minutes, and the rarer it is, the bigger its landing and alert. Grab it with any unit, carry it home to your nest, and keep it alive until it hatches into a Relic. Your opponent can hunt your carriers and raid your nest. There are now 10 rarities, up to Iconic, Main Character and Glitched, and 90 new Relics to collect. Slop also has a new look: Living Sludge, green goo on browner wet ground. Campaign and Mastery missions play as before.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v041-eggs.jpg",
+   "link_screen": "skirmish",
+   "pinned": true
+  },
+  {
    "id": "2026-12-21-v040",
    "date": "2026-12-21",
    "kind": "update",
@@ -8,7 +18,7 @@
    "body": "In Skirmish, each faction now fights its own way. X-odus can lift whole buildings and launch them anywhere, and call a Starlynx Drop onto a beacon. MacroSoft picks a Patch every few minutes (then freezes for the restart) and rents its army on Licensing. Meh-ta units earn Likes for kills and hit harder as they go viral, and the Feedbook Tower spawns hologram decoys. Amazen drones deliver new units straight to your rally point inside the Fulfilment Centre zone. Each faction also gets two new units, from the Boring Mole to the Fire Phone Torcher. Campaign and Mastery missions play as before.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v040-factions.jpg",
    "link_screen": "skirmish",
-   "pinned": true
+   "pinned": false
   },
   {
    "id": "2026-12-19-v039",
