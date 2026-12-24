@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "id": "2026-12-24-v044",
+   "date": "2026-12-24",
+   "kind": "update",
+   "title": "0.44: Please read the Terms & Conditions",
+   "body": "The Collective has a new specialist in Skirmish and the Daily Drop. The Terms & Conditions Clerk fires rolled-up fine print that slows whatever it hits by 40% for 2 seconds, while the enemy is still scrolling. It takes the Clippit Consultant's slot in free matches, and the AI builds it too. Campaign and Mastery missions keep the Consultant.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v040-factions.jpg",
+   "link_screen": "skirmish",
+   "pinned": true
+  },
+  {
    "id": "2026-12-23-v043",
    "date": "2026-12-23",
    "kind": "update",
@@ -8,7 +18,7 @@
    "body": "Raids on harvesters were deciding too many Skirmish matches. In Skirmish and the Daily Drop, every faction's harvester now shrugs off a fifth of incoming pierce damage, and the Tesler Semi gets a sturdier frame (1000 hp). Harvesters still don't fight back, so guard your Wells. Campaign and Mastery missions play as before.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v040-factions.jpg",
    "link_screen": "skirmish",
-   "pinned": true
+   "pinned": false
   },
   {
    "id": "2026-12-23-v042",
