@@ -1,6 +1,16 @@
 {
  "posts": [
   {
+   "id": "2026-12-25-v045",
+   "date": "2026-12-25",
+   "kind": "update",
+   "title": "0.45: Everyone has a fighting style now",
+   "body": "Four more unit roles get their own way of fighting in Skirmish and the Daily Drop. Anti-tank units Brace and hold their ground. Anti-air units and medics Escort the troops near them, and medics only tag along with infantry. Heavies and signature units go Juggernaut and push straight through, and elite units Pick off the best target. Your orders always come first. Campaign and Mastery missions play as before.",
+   "image": "https://boredhippie.github.io/flame-wars-news/images/v040-factions.jpg",
+   "link_screen": "skirmish",
+   "pinned": true
+  },
+  {
    "id": "2026-12-24-v044",
    "date": "2026-12-24",
    "kind": "update",
@@ -8,7 +18,7 @@
    "body": "The Collective has a new specialist in Skirmish and the Daily Drop. The Terms & Conditions Clerk fires rolled-up fine print that slows whatever it hits by 40% for 2 seconds, while the enemy is still scrolling. It takes the Clippit Consultant's slot in free matches, and the AI builds it too. Campaign and Mastery missions keep the Consultant.",
    "image": "https://boredhippie.github.io/flame-wars-news/images/v040-factions.jpg",
    "link_screen": "skirmish",
-   "pinned": true
+   "pinned": false
   },
   {
    "id": "2026-12-23-v043",
